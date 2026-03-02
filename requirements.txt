@@ -1,0 +1,16 @@
+# Datamining 모듈 의존성
+httpx>=0.27.0
+pydantic>=2.10.0
+pydantic-settings>=2.7.0
+python-dotenv>=1.0.0
+
+# 시장 데이터
+yfinance>=0.2.36
+pykrx>=1.0.45
+
+# 홈페이지 분석
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# LLM (OpenAI 호환 API)
+openai>=1.12.0
